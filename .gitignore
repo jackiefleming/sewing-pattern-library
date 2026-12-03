@@ -1,0 +1,15 @@
+# Build output and dependencies
+node_modules/
+web/dist/
+.env.local
+
+# Not for a public repo: the designers' copyrighted instruction PDFs and local files
+pattern_instructions/
+*.zip
+*.docx
+.DS_Store
+CLAUDE.md
+.claude/
+
+# Designers' line drawings: served from the Supabase view-images bucket, not republished here
+view-images/
